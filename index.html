@@ -1,77 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
 
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/images/favicon-32x32.png"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="styles.css">
 
-    <title>Multi-step form</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-    <style>
-      .attribution {
-        font-size: 11px;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-      }
-    </style>
-  </head>
-  <body>
+  <title>Multi-step form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+
+<body>
+  <section class="main-container">
     <!-- Sidebar start -->
 
-    Step 1 Your info Step 2 Select plan Step 3 Add-ons Step 4 Summary
+    <!-- Step 1 Your info    -->
+    <!-- <img src="./assets/images/bg-sidebar-mobile.svg" alt="" class="mobile-img"> -->
+    <aside class="side-bar">
+      <img src="./assets/images/bg-sidebar-desktop.svg" alt="" class="desktop-img">
+      <div class="step-details-menu">
+
+        <div class="menu-step ">
+          <div class="step-menu circle active-circle">1</div>
+          <div class="step-details">
+            <div class="step-heading">STEP 1</div>
+            <div class="step-name">YOUR INFO</div>
+          </div>
+        </div>
+
+        <div class="menu-step">
+          <div class="step-menu circle">2</div>
+          <div class="step-details">
+            <div class="step-heading">STEP 2</div>
+            <div class="step-name">SELECT PLAN</div>
+          </div>
+        </div>
+
+        <div class="menu-step">
+          <div class="step-menu circle">3</div>
+          <div class="step-details">
+            <div class="step-heading">STEP 3</div>
+            <div class="step-name">ADD-ONS</div>
+          </div>
+        </div>
+
+        <div class="menu-step">
+          <div class="step-menu circle">4</div>
+          <div class="step-details">
+            <div class="step-heading">STEP 4</div>
+            <div class="step-name">SUMMARY</div>
+          </div>
+        </div>
+      </div>
+    </aside>
 
     <!-- Sidebar end -->
+    <div class="form-container">
+      <div class="section-heading-div">
+        <h1 class="section-heading">Personal info</h1>
+        <p class="section-info">Please provide your name, email address, and phone number.</p>
+      </div>
+      <!-- Step 1 start -->
 
-    <!-- Step 1 start -->
+      <div class="step-1 step-box">
+        <div class="label-error">
+        <label for="name">Name</label>
+        <p class="error hide name-error">This field is required</p>
+        </div>
+        <input type="text" id="name" placeholder="e.g. Stephen King" class="name">
+        <div class="label-error">
+          <label for="name">Email Address</label>
+          <p class="error hide email-error">This field is required</p>
+        </div>
+        <input type="email" id="email" placeholder="e.g. stephenking@lorem.com" class="email">
+        <div class="label-error">
+          <label for="name">Phone Number</label>
+          <p class="error hide number-error">This field is required</p>
+        </div>
+        <input type="tel" id="number" placeholder="e.g. +1 234 567 890" class="number">
+      </div>
 
-    Personal info Please provide your name, email address, and phone number.
-    Name e.g. Stephen King Email Address e.g. stephenking@lorem.com Phone Number
-    e.g. +1 234 567 890 Next Step
+      <!-- Step 1 end -->
 
-    <!-- Step 1 end -->
+      <!-- Step 2 start -->
 
-    <!-- Step 2 start -->
+      <!-- 
+         Monthly Yearly Go Back Next Step -->
+      <div class="step-2 step-box hide">
+        <div class="plans-div">
+          <div class="arcade-div plan-box active">
+            <img src="./assets/images/icon-arcade.svg" alt="">
+            <div class="plan-details-div">
+              <div class="plan-name">Arcade</div>
+              <div class="plan-price">$9/mo</div>
+              <div class="offer hide">2 months free</div>
+            </div>
+          </div>
+          <div class="advanced-div plan-box">
+            <img src="./assets/images/icon-advanced.svg" alt="">
+            <div class="plan-details-div">
+              <div class="plan-name">Advanced</div>
+              <div class="plan-price">$12/mo</div>
+              <div class="offer hide">2 months free</div>
+            </div>
+          </div>
+          <div class="pro-div plan-box">
+            <img src="./assets/images/icon-pro.svg" alt="">
+            <div class="plan-details-div">
+              <div class="plan-name">Pro</div>
+              <div class="plan-price">$15/mo</div>
+              <div class="offer hide">2 months free</div>
+            </div>
+          </div>
+        </div>
 
-    Select your plan You have the option of monthly or yearly billing. Arcade
-    $9/mo Advanced $12/mo Pro $15/mo Monthly Yearly Go Back Next Step
+        <div class="plan-duration-div">
+          <p class="monthly">Monthly</p>
+          <div class="plan-change">
+            <div class="plan-change-toggle"></div>
+          </div>
+          <p class="yearly">Yearly</p>
+        </div>
+      </div>
 
-    <!-- Step 2 end -->
+      <!-- Step 2 end -->
 
-    <!-- Step 3 start -->
+      <!-- Step 3 start -->
 
-    Pick add-ons Add-ons help enhance your gaming experience. Online service
-    Access to multiplayer games +$1/mo Larger storage Extra 1TB of cloud save
-    +$2/mo Customizable Profile Custom theme on your profile +$2/mo Go Back Next
-    Step
+      <!--  
+       
+        Go Back Next
+    Step -->
 
-    <!-- Step 3 end -->
+      <div class="step-3 step-box hide add-on-div">
+        <div class="add-on-box active">
+          <div class="details-box">
+            <input type="checkbox" checked>
+            <div class="add-on-details">
+              <div class="add-on-name">Online service</div>
+              <div class="add-on-info">Access to multiplayer games</div>
+            </div>
+          </div>
+          <div class="add-on-price">+$1/mo</div>
+        </div>
 
-    <!-- Step 4 start -->
+        <div class="add-on-box active">
+          <div class="details-box">
+            <input type="checkbox" checked>
+            <div class="add-on-details">
+              <div class="add-on-name">Larger storage</div>
+              <div class="add-on-info">Extra 1TB of cloud save</div>
+            </div>
+          </div>
+          <div class="add-on-price">+$2/mo</div>
+        </div>
 
-    Finishing up Double-check everything looks OK before confirming.
 
-    <!-- Dynamically add subscription and add-on selections here -->
+        <div class="add-on-box">
+          <div class="details-box">
+            <input type="checkbox">
+            <div class="add-on-details">
+              <div class="add-on-name">Customizable Profile</div>
+              <div class="add-on-info">Custom theme on your profile</div>
+            </div>
+          </div>
+          <div class="add-on-price">+$2/mo</div>
+        </div>
+      </div>
 
-    Total (per month/year) Go Back Confirm
+      <!-- Step 3 end -->
 
-    <!-- Step 4 end -->
+      <!-- Step 4 start -->
 
-    <!-- Step 5 start -->
+      <!--  -->
 
-    Thank you! Thanks for confirming your subscription! We hope you have fun
-    using our platform. If you ever need support, please feel free to email us
-    at support@loremgaming.com.
 
-    <!-- Step 5 end -->
-  </body>
+      <div class="step-4 step-box hide">
+        <div class="selected-details-box">
+          <div class="selected-plan">
+            <div class="selected-plan-details">
+              <!-- <div class="selected-plan-name">Arcade (Monthly)</div> -->
+              <button class="change-plan-button">Change</button>
+            </div>
+            <!-- <div class="selected-plan-price">$9/mo</div> -->
+          </div>
+          <div class="selected-add-on-box">
+            <!-- <div class="selected-add-on"> -->
+              <!-- <div class="selected-add-on-name">Online service</div>
+              <div class="selected-add-on-price">+$1/mo</div> -->
+            <!-- </div> -->
+          </div>
+        </div>
+        <div class="total-price-box">
+          <div class="total-name">Total (per month)</div>
+          <div class="total-price">+$12/mo</div>
+        </div>
+      </div>
+
+      <!-- Dynamically add subscription and add-on selections here -->
+
+      <!-- Total (per month/year) Go Back Confirm -->
+
+      <!-- Step 4 end -->
+
+      <!-- Step 5 start -->
+      <!-- 
+     -->
+
+      <div class="step-5 step-box hide">
+        <img src="./assets/images/icon-thank-you.svg" alt="">
+        <div class="thank-you">Thank you!</div>
+        <div class="thank-you-matter">Thanks for confirming your subscription! We hope you have fun
+        using our platform. If you ever need support, please feel free to email us
+        at support@loremgaming.com.</div>
+      </div>
+
+      <!-- Step 5 end -->
+      <div class="navigation">
+        <button class="go-back">Go Back</button>
+        <button class="next-step">Next Step</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
 </html>
