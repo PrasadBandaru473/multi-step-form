@@ -73,7 +73,7 @@ body {
   padding: 0.8rem;
   border-radius: 10px;
   margin: 2rem;
-  max-width: min(100%, 1024px);
+  min-width: min(100%, 900px);
 }
 
 .form-container {
