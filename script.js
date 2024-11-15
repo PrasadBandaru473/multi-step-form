@@ -147,22 +147,32 @@ function isInputValid() {
   let validEmail = isEmail(emailValue);
   let validNumber = isPhoneNumber(phoneNumberValue);
   if (!validName) {
-    nameError.classList.remove("hide");
+    addError(nameError, nameInput);
   } else {
-    nameError.classList.add("hide");
+    removeError(nameError, nameInput);
   }
   if (!validEmail) {
-    emailError.classList.remove("hide");
+    addError(emailError, emailInput);
   } else {
-    emailError.classList.add("hide");
+    removeError(emailError, emailInput);
   }
   if (!validNumber) {
-    numberError.classList.remove("hide");
+    addError(numberError, phoneNumberInput);
   } else {
-    numberError.classList.add("hide");
+    removeError(numberError, phoneNumberInput);
   }
 
+  
   return validEmail && validName && validNumber;
+}
+function removeError(error,input) {
+  error.classList.add("hide");
+  input.classList.remove("error-border");
+}
+
+function addError(error,input) {
+  error.classList.remove("hide");
+  input.classList.add("error-border");
 }
 
 function isName(value) {
@@ -273,7 +283,7 @@ function handlePlanChange() {
     changeButtonPosition("flex-end");
     changePrices(yearlyPrices, yearlyAddOnPrices);
     changePeriod("yearly");
-    changeColor(monthly,yearly);
+    changeColor(monthly, yearly);
     offer.forEach((box) => {
       box.classList.remove("hide");
     });
@@ -281,7 +291,7 @@ function handlePlanChange() {
     changeButtonPosition("flex-start");
     changePrices(monthlyPrices, monthlyAddOnPrices);
     changePeriod("monthly");
-    changeColor(yearly,monthly);
+    changeColor(yearly, monthly);
     offer.forEach((box) => {
       box.classList.add("hide");
     });
