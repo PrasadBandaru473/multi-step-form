@@ -155,7 +155,6 @@ body {
   border-radius: 10px;
   width: 100%;
   padding: 1.2rem 1rem;
-  overflow: hidden;
   cursor: pointer;
 }
 
@@ -423,6 +422,9 @@ body {
 }
 
 @media screen and (max-width: 950px) {
+  .main-container {
+      min-width: min(100%, 768px);
+  }
   .form-container {
     padding: 1rem 1.5rem;
   }
@@ -489,6 +491,8 @@ body {
     width: 90%;
     margin: 0 auto;
     border-radius: 10px;
+    min-width: min(90%, 600px);
+    max-width: 600px;
   }
 
   .navigation {
