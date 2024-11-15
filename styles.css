@@ -74,6 +74,7 @@ body {
   border-radius: 10px;
   margin: 2rem;
   min-width: min(100%, 900px);
+  max-width: 900px;
 }
 
 .form-container {
