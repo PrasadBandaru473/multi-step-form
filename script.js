@@ -29,14 +29,15 @@ let yearlyPrices = ["+$90/yr", "+$120/yr", "+$150/yr"];
 let monthlyAddOnPrices = ["+$1/mo", "+$2/mo", "+$3/mo"];
 let yearlyAddOnPrices = ["+$10/yr", "+$20/yr", "+$20/yr"];
 let currentStep = 0;
-updatedCheckoutDetails();
 
 planChange.addEventListener("click", () => {
   handlePlanChange();
-  updatedCheckoutDetails();
 });
 
 nextStep.addEventListener("click", () => {
+  if (currentStep == 2) {
+    updatedCheckoutDetails();
+  }
   if (currentStep === 0 && !isInputValid()) {
     return;
   } else {
@@ -63,13 +64,11 @@ planBoxes.addEventListener("click", (e) => {
   currentActivePlan.classList.remove("active");
   e.target.classList.add("active");
   currentActivePlan = e.target;
-  updatedCheckoutDetails();
 });
 
 addOnBoxes.addEventListener("click", (e) => {
   if (e.target === addOnBoxes) return;
   handleaddOns(e);
-  updatedCheckoutDetails();
 });
 
 function handleaddOns(e) {
@@ -162,15 +161,14 @@ function isInputValid() {
     removeError(numberError, phoneNumberInput);
   }
 
-  
   return validEmail && validName && validNumber;
 }
-function removeError(error,input) {
+function removeError(error, input) {
   error.classList.add("hide");
   input.classList.remove("error-border");
 }
 
-function addError(error,input) {
+function addError(error, input) {
   error.classList.remove("hide");
   input.classList.add("error-border");
 }
